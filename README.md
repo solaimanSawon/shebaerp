@@ -1,6 +1,6 @@
 # ShebaERP — Hospital & Pharmacy ERP
 
-**Live Demo:** _coming soon (Vercel)_
+**Live Demo:** https://shebaerp.vercel.app
 
 A complete hospital & pharmacy ERP for a Bangladeshi private hospital — patients,
 doctor appointments with queue management, ward/bed admissions, billing with
