@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShebaERP — Hospital &amp; Pharmacy ERP</title>
+<link rel="stylesheet" href="/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div id="loginView" class="login-wrap">
+  <div class="login-card">
+    <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></div>
+    <h1>ShebaERP</h1>
+    <p class="muted">Hospital &amp; Pharmacy ERP — patients, appointments, wards, billing, pharmacy, lab and accounts in one calm workspace.</p>
+    <form id="loginForm">
+      <label>Email<input type="email" id="loginEmail" required placeholder="admin@shebaerp.app"></label>
+      <label>Password<input type="password" id="loginPassword" required placeholder="••••••••"></label>
+      <p class="error" id="loginError"></p>
+      <button class="btn primary block" type="submit">Sign in</button>
+    </form>
+    <div class="demo-fill">
+      <span>One-click demo login:</span>
+      <button data-demo="admin">Admin</button>
+      <button data-demo="doctor">Doctor</button>
+      <button data-demo="staff">Staff</button>
+    </div>
+    <p class="notice">Portfolio demo — all names, patients and figures are fictional. Data resets on restart.</p>
+  </div>
+</div>
+
+<div id="appView" class="layout hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><span class="brand-mark small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>
+      <div><strong>ShebaERP</strong><small>Hospital &amp; Pharmacy</small></div></div>
+    <nav id="sideNav"></nav>
+    <div class="side-foot">
+      <div id="userChip"></div>
+      <button id="resetBtn" class="btn ghost-light block">Reset demo data</button>
+      <button id="logoutBtn" class="btn ghost-light block">Sign out</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn" aria-label="Menu">☰</button>
+      <h2 id="pageTitle">Dashboard</h2>
+      <span class="topbar-note">Fictional demo data</span>
+    </header>
+    <section id="content"></section>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-card" id="modalCard"></div></div>
+<div id="toast" class="toast hidden"></div>
+<div id="printArea"></div>
+<script src="/app.js"></script>
+</body>
+</html>
