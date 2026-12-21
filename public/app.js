@@ -481,3 +481,6 @@ VIEWS.audit = async () => {
     try { user = (await api('/api/auth/me')).user; enterApp(); return; } catch { localStorage.removeItem('sheba_token'); }
   }
 })();
+
+/* demo auto-login for portfolio screenshots: /?demo=1 */
+if(new URLSearchParams(location.search).get("demo")==="1"){setTimeout(()=>{const b=document.querySelector("[data-demo],[data-fill]");if(b){b.click();const f=document.querySelector("#loginForm");if(f&&b.hasAttribute("data-fill"))f.requestSubmit();}},300);}
